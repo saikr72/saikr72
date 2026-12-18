@@ -2,11 +2,15 @@
 
 I’m a full-stack developer building tools for procurement, learning and operations. I work with React, TypeScript, Node.js, Laravel and Docker.
 
-**[Explore my live portfolio](https://saikr72.github.io/developer-portfolio/)** · [Browse the five case studies](https://saikr72.github.io/developer-portfolio/#projects)
+## [Explore my 3D portfolio ↗](https://my-portfolio.saikumar984.workers.dev/)
+
+Scroll to see a sculpture built with Three.js unfold into the eight layers of my web stack, then explore my projects and experience.
+
+[Read five engineering case studies on GitHub Pages](https://saikr72.github.io/developer-portfolio/#projects) for architecture decisions, implementation details and test results.
 
 ## Featured project · Supply Desk v0.2.0
 
-**Would you pay $22.50 more to get a shipment three days earlier?** In the [interactive portfolio case study](https://saikr72.github.io/developer-portfolio/#b2b-procurement-rfq-engine), I show how a buyer weighs two bids when neither meets both the budget and the deadline.
+**Would you pay $22.50 more to get a shipment three days earlier?** In the [Supply Desk case study](https://saikr72.github.io/developer-portfolio/#b2b-procurement-rfq-engine), I show how a buyer weighs two bids when neither meets both the budget and the deadline.
 
 - Suppliers review PDF and Excel quotes in their browser before submitting prices.
 - Buyers adjust cost and delivery weights, check risks and request optional AI-assisted negotiation drafts.
